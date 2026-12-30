@@ -19,7 +19,11 @@ It is client-side: the server doesn't need the mod. Like the original, it tells 
 
 ## Install
 
-The port has been sent to the Starling library, where it is reviewed before it can appear in the launcher under **Mods**. This repository has the source code; there is no download here yet.
+1. On the [release page](https://github.com/notKRISHNA007/Marlows-crystal-optimizer-starling/releases/latest), copy the link of `marlowcrystal.smod`.
+2. In the Starling launcher, open **Mods**, paste the link in the search box and tap **Import .smod**.
+3. Start the game, open **Mods** and tap **Compile**. It takes about 2 minutes. Then tap **Restart now**.
+
+The port has also been sent to the Starling library. The Starling team has not reviewed it yet.
 
 ## Differences from the original
 
