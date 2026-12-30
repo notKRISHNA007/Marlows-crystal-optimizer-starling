@@ -55,6 +55,10 @@ cargo test
 
 The first command also fetches the SDK, which the tests need.
 
+## Contact
+
+Found a bug in this port, or have a question? Message `kagenou_cid0` on Discord. Please don't report problems with this port to the original authors.
+
 ## License
 
 MIT, as the original. See [LICENSE](LICENSE).
