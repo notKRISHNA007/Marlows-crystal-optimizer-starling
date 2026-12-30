@@ -1,0 +1,6 @@
+{
+  "marlowcrystal.config.title": "Marlow's Crystal Optimizer",
+  "marlowcrystal.config.category.crystals": "Crystals",
+  "marlowcrystal.config.keep_render": "Keep Render",
+  "marlowcrystal.config.keep_render.description": "Keeps a broken crystal visible until the server removes it. The next crystal can still be placed where it stood straight away. If the server did not break it, that placement stops as soon as that is known, and at the latest 30 ticks after the hit, a second and a half at the normal tick rate."
+}
